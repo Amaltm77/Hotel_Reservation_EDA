@@ -1,0 +1,23 @@
+#TYPE Microsoft.PowerShell.Commands.HistoryInfo,
+Id,CommandLine
+1,cd .\Desktop\
+2,mkdir Crypto_Market_EDA
+3,cd .\Crypto_Market_EDA\
+4,mkdir data
+5,mkdir notebooks
+6,mkdir visualizations
+7,mkdir src
+8,New-Item src/data_cleaning.py -ItemType File
+9,New-Item src/data_analysis.py -ItemType File
+10,New-Item src/visualization.py -ItemType File
+11,New-Item main.py -ItemType File
+12,New-Item requirements.txt -ItemType File
+13,New-Item README.md -ItemType File
+14,New-Item notebooks/exploratory_analysis.ipynb -ItemType File
+15,tree /F
+16,code .
+17,python -m venv venv
+18,venv\Scripts\activate
+19,pip install pandas numpy matplotlib seaborn plotly jupyter ipykernel kaggle
+20,pip freeze > requirements.txt
+21,Get-History history -a Terminalhistory.txt
